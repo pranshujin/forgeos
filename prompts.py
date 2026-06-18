@@ -11,7 +11,7 @@ Analyze this Git diff and return:
 5. Suggested tests
 6. Follow-up engineering tasks
 
-Be specific and practical.
+Be specific, practical, and concise.
 
 Git diff:
 {diff}
