@@ -1,0 +1,6 @@
+- def validate_token(token):
+-     return token == "valid"
++ def validate_token(token):
++     if not token:
++         return False
++     return token.startswith("jwt_")
