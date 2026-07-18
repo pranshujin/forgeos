@@ -1,3 +1,5 @@
 .env
 __pycache__/
 *.pyc
+analysis_history.md
+.DS_Store
